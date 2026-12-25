@@ -1,0 +1,11 @@
+trigger:
+  - main
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+  - script: |
+      python3 --version
+      python3 -c "print('pipeline ok')"
+    displayName: 'Hello pipeline'
